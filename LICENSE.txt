@@ -1,0 +1,52 @@
+# Archive OS License (AOSL v1.0)
+
+Copyright (c) 2026 Andrés Felipe Salcedo Olivero
+
+## 1. Permisos
+
+Se permite a cualquier persona:
+
+* Usar Archive OS para fines personales o educativos
+* Descargar y ejecutar el sistema
+* Estudiar su funcionamiento
+
+## 2. Restricciones
+
+NO se permite:
+
+* Vender Archive OS sin autorización
+* Redistribuir versiones modificadas como si fueran oficiales
+* Eliminar créditos del creador original
+* Usar Archive OS para actividades ilegales
+
+## 3. Modificaciones
+
+Se permite modificar el sistema, pero:
+
+* Debe indicarse claramente que es una versión modificada
+* No puede presentarse como versión oficial
+* Debe incluir referencia al proyecto original
+
+## 4. Responsabilidad
+
+El software se proporciona "tal cual", sin garantías.
+
+El creador no se hace responsable por:
+
+* Daños en hardware o software
+* Pérdida de datos
+* Problemas de seguridad derivados del uso
+
+## 5. Marca y nombre
+
+El nombre "Archive OS" y su logo son propiedad del creador.
+
+No pueden usarse para proyectos derivados sin permiso.
+
+## 6. Donaciones
+
+Las donaciones son voluntarias y no otorgan derechos adicionales.
+
+## 7. Aceptación
+
+Al usar Archive OS, aceptas esta licencia.
